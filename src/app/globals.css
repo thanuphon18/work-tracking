@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-noto-thai), ui-sans-serif, system-ui, sans-serif;
+}
+
+html {
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Native date inputs collapse to their content width on iOS Safari. */
+input[type="date"] {
+  min-height: 3rem;
+  -webkit-appearance: none;
+  appearance: none;
+}
